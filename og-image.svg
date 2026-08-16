@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F7F5ED"/>
+  <rect width="1200" height="12" fill="#2F6B3B"/>
+  <g transform="translate(100,150)">
+    <rect x="0" y="130" width="280" height="150" rx="28" fill="#E7F0E4" stroke="#2F6B3B" stroke-width="14"/>
+    <path d="M34 176 h212 M34 208 h212 M34 240 h170" stroke="#8B5E34" stroke-width="12" stroke-linecap="round"/>
+    <path d="M140 130 V44" stroke="#2F6B3B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M140 76 C110 76 90 56 85 26 C115 26 135 42 140 71 Z" fill="#2F6B3B"/>
+    <path d="M140 86 C170 86 190 66 195 36 C165 36 145 52 140 81 Z" fill="#4E8A4C"/>
+  </g>
+  <text x="450" y="252" font-family="'Epilogue', 'DejaVu Sans', sans-serif" font-size="84" font-weight="800" fill="#1E2A20">Kijilimo</text>
+  <text x="454" y="326" font-family="'DejaVu Sans', sans-serif" font-size="34" font-weight="700" fill="#2F6B3B">Keep your farms and their numbers in one place.</text>
+  <text x="454" y="390" font-family="'DejaVu Sans', sans-serif" font-size="26" fill="#4A524C">Crops, livestock, money and field work — recorded from</text>
+  <text x="454" y="428" font-family="'DejaVu Sans', sans-serif" font-size="26" fill="#4A524C">your phone, with a marketplace and farmer knowledge.</text>
+  <rect y="566" width="1200" height="64" fill="#1E2A20"/>
+  <text x="88" y="607" font-family="'DejaVu Sans', sans-serif" font-size="26" font-weight="700" fill="#F7F5ED">kijilimo.cseco.co.ke</text>
+  <text x="880" y="607" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#C9D6C4">A kilimo.tech product</text>
+</svg>
